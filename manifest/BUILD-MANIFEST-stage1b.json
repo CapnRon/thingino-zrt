@@ -1,7 +1,7 @@
 {
   "schema": "thingino-zrt/build-manifest/1",
   "created": "2026-11-29T01:30:28+0800",
-  "git_rev": "",
+  "git_rev": "d8e63bd50d8ba89076e0c72306bf3a1f3ec657b0",
   "image": {
     "file": "/root/a1-work/images/ZRT_s1_unified_mmckomod_20261129.bin",
     "size": 16777216,
