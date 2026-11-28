@@ -19,6 +19,11 @@ This repo is the clean, saved state of that work:
   module layout, manifest generator).
 - `manifest/BUILD-MANIFEST-stage1b.json` - hashes of the verified Stage-1 image and inputs.
 
+## Rebased branch
+
+`CapnRon/thingino-firmware` branch `zrt-stage1` (commit `4d48ceb`) on top of
+upstream master `d1d2699` (2026-11-28). See `docs/REBASE-20261128.md`.
+
 ## Status
 
 Stage 1 (kernel merge, boot chain, modules, initrd, WiFi) is **hardware-verified**:
